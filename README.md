@@ -1,1 +1,3 @@
-# TomoDatchi-release
+# TomoDatchi macOS
+
+Official macOS release downloads for TomoDatchi.
